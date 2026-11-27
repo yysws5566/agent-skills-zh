@@ -13,7 +13,7 @@ examples_en:
 - "Have the panel weigh this plan"
 - "Assemble experts to advise me"
 - "Compare these two options"
-version: 1.0.5
+version: 1.0.6
 author: "ayan"
 ---
 
@@ -103,3 +103,6 @@ author: "ayan"
 - 本 skill 按「现状」提供（MIT 许可），作者不对使用结果作任何保证。
 - 使用者自负合规责任：请遵守你所在平台的服务条款与当地法规；生成的任何内容发布前请自查（广告法、违禁词、版权）。
 - 本包不代任何第三方品牌、不含第三方私有数据；文中出现的第三方产品名仅为功能互操作说明或示例，与相应方无关联、无赞助。
+## 免责与许可
+
+本 skill 按「现状」提供（MIT 许可）；作者不对使用效果作任何担保，亦不承担因使用或无法使用造成的任何损失与责任，禁止用于违法违规用途。完整免责声明与 MIT 许可证全文见 [免责声明.md](免责声明.md)。
