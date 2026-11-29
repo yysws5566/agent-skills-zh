@@ -1,5 +1,15 @@
 # agent-skills-zh
 
+<p align="center">
+  <img src="docs/banner.png" alt="agent-skills-zh · 4 个开源技能，挑着装或全装" width="100%">
+</p>
+
+<p align="center">
+  <video src="https://github.com/yysws5566/agent-skills-zh/raw/main/docs/demo.mp4" controls muted playsinline width="100%"></video>
+  <br>
+  <sub>功能示意动画（非录屏），30 秒 · <a href="https://github.com/yysws5566/agent-skills-zh/blob/main/docs/demo.mp4">视频打不开就点这里</a></sub>
+</p>
+
 > 4 个从真实工作流里长出来的中文 Agent Skills——给 Claude Code / OpenClaw / 任何认 SKILL.md 标准的客户端。
 > Chinese agent skills forged in real daily workflows. Pure text + scripts, zero bundled binaries.
 
